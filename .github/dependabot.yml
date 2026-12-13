@@ -6,6 +6,12 @@ updates:
     schedule:
       interval: "weekly"
     open-pull-requests-limit: 5
+    ignore:
+      # React Router 8 is ESM-only and uses import.meta, which the Jest 27
+      # bundled with react-scripts 5 cannot load. Remove this once the app
+      # moves from Create React App to Vite and Vitest.
+      - dependency-name: "react-router"
+        update-types: ["version-update:semver-major"]
     groups:
       npm-minor-and-patch:
         applies-to: version-updates
