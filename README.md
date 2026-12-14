@@ -19,8 +19,8 @@ admission and delivery work.
 
 ## Develop and verify
 
-Install from the committed npm lockfile and start the React 19 / MUI 9 / React Router 7 /
-Create React App development server:
+Install from the committed npm lockfile (npm 11) and start the React 19 / MUI 9 /
+React Router 8 / Vite development server on http://localhost:3000:
 
 ```text
 npm ci
@@ -30,14 +30,16 @@ npm start
 Before review:
 
 ```text
-npm test -- --watchAll=false --runInBand
+npm test
 npm run build
+npm run preview
 ```
 
 The PR workflow also checks exact PDF regeneration with pinned Python
 dependencies. Use the [review checklist](docs/README.md#review-a-change) for
-layout, navigation, accessibility, and resume checks. The Docker builder pins
-Node 18 and PR CI pins Node 24.18.1; toolchain modernization is separate work.
+layout, navigation, accessibility, and resume checks. Tests run on Vitest
+with jsdom; `npm run build` writes `build/`, which the Docker image serves with
+nginx. PR CI pins Node 24.18.1.
 
 ## Release
 
