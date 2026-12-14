@@ -24,7 +24,7 @@ jobs:
           node-version: 24.18.1
           cache: npm
       - run: npm ci
-      - run: npm test -- --watchAll=false --runInBand
+      - run: npm test
         env:
           CI: true
       - name: Verify generated resume

@@ -117,7 +117,7 @@ test('backend skills and qualifications remain specific without new tenure claim
 });
 
 test('public metadata matches backend positioning without private application context', () => {
-  const html = readFileSync(path.join(process.cwd(), 'public/index.html'), 'utf8');
+  const html = readFileSync(path.join(process.cwd(), 'index.html'), 'utf8');
   const page = document.createElement('html');
   page.innerHTML = html;
   expect(page.querySelector('title').textContent).toBe('Braiden Miller | Senior Software Engineer');

@@ -1,4 +1,5 @@
 import React, { act } from 'react';
+import { vi } from 'vitest';
 import { createRoot } from 'react-dom/client';
 import { MemoryRouter } from 'react-router';
 import { ThemeProvider } from '@mui/material/styles';
@@ -13,7 +14,7 @@ const originalScroll = Element.prototype.scrollIntoView;
 
 beforeEach(() => {
   window.history.replaceState({}, '', '/');
-  Element.prototype.scrollIntoView = jest.fn();
+  Element.prototype.scrollIntoView = vi.fn();
   container = document.createElement('div');
   document.body.appendChild(container);
   root = createRoot(container);
@@ -27,7 +28,7 @@ afterEach(() => {
 });
 
 const renderNavigation = () => act(() => root.render(
-  <ThemeProvider theme={theme}><MemoryRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+  <ThemeProvider theme={theme}><MemoryRouter>
     <Navigation />
     <section id="projects"><h2>Projects you can explore</h2></section>
     <section id="about"><h2>Background and experience</h2></section>
