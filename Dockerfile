@@ -1,4 +1,5 @@
-# build stage: same Node release CI tests with (.github/workflows/ci.yml)
+# build stage: the only Node release declaration; PR CI reads this line and tests on it
+# (.github/workflows/ci.yml). Node 26 is the Active LTS line (Lithium).
 FROM node:26.14.0-alpine@sha256:454d0b047f8c94058fee4e5c4c05c6ff84eb61989321c334cbb6f343f295a9eb AS build-stage
 WORKDIR /app
 COPY package*.json ./

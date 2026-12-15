@@ -12,7 +12,7 @@ updates:
         patterns: ["*"]
         update-types: ["minor", "patch"]
 
-  # Base images; keep the Node release in step with setup-node in ci.yml.
+  # Base images. PR CI reads the Node release from the Dockerfile, so a bump here also moves CI.
   - package-ecosystem: "docker"
     directory: "/"
     schedule:
@@ -21,6 +21,9 @@ updates:
       # Odd nginx minors are mainline; stay on the even stable line.
       - dependency-name: "nginx"
         update-types: ["version-update:semver-minor", "version-update:semver-major"]
+      # Odd Node majors never become LTS; move to the next even LTS line by hand.
+      - dependency-name: "node"
+        update-types: ["version-update:semver-major"]
     groups:
       docker-minor-and-patch:
         applies-to: version-updates
