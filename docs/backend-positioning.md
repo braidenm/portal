@@ -37,3 +37,36 @@ Native iPhone sharing and native PDF viewer behavior need their own device accep
 See [the visual review](visual-review-20261128.md) for layout evidence and limits. The [2026-10-20 record](https://github.com/braidenm/portfolio/blob/bae440de6bf696f25b43d42a27da648df959cd46/docs/backend-positioning.md) retains the earlier validation history.
 
 Resume source/PDF changes must follow [resume maintenance](resume-maintenance.md), including the Platform Demo mirror. Backend/security admission, runtime upgrades, and release operations remain separate from this presentation slice.
+
+
+## December 21, 2026: team enablement and AI engineering
+
+The owner requested stronger staff-level positioning around leading large projects,
+helping teams apply standards, and making useful engineering practices reusable.
+The employed title remains Senior Software Engineer II. The site describes that
+scope through technical direction, API standards, search libraries, coaching, and
+production delivery; it does not claim a new title or unmeasured organization-wide
+adoption.
+
+The AI section now describes the personal project's shared working method:
+requirements agreed with people, reusable skills, repository rules, bounded agent
+tasks, independent review, tests, CI and deployment verification. The public
+[delivery guide](https://app.braidenmiller.com/about/developer/delivery) provides
+implementation context and limits. Tool portability and demonstrated installation
+remain different claims. No frontier-model research, benchmark result or
+productivity percentage is implied.
+
+The supplied work journal also records a Pax8 AI pilot team and presenting findings
+to the engineering organization. That narrower employer contribution is included;
+it does not imply that the personal skill library was adopted across Pax8.
+
+Reviewed against [GitLab's staff engineering framework](https://handbook.gitlab.com/handbook/engineering/careers/matrix/development/dev/backend/staff/)
+and [OpenAI's harness engineering account](https://openai.com/index/harness-engineering/)
+on December 21, 2026. They inform the emphasis on team enablement, reusable context
+and feedback loops; their results and organization practices are not attributed
+to this portfolio.
+
+This request supersedes the earlier exclusion of AI from the resume. Keep the
+canonical PDF, preview revision and Platform Demo mirror aligned through
+[resume maintenance](resume-maintenance.md). A source review or local browser check
+is not a deployment receipt; record current-head CI and live acceptance separately.

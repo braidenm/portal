@@ -15,7 +15,7 @@ verification records have separate owners.
 Preserve confirmed titles, dates, qualifications, and numerical outcomes. The
 webhook timing is a load-test dispatch result. Personal projects stay separate
 from employer work; work for friends or clients needs owner approval before
-appearing as a portfolio demo. The owner excludes AI content from the resume.
+appearing as a portfolio demo. The owner approved adding AI engineering on December 21, 2026. Keep personal-project AI workflows distinct from employer experience; describe reusable skills, shared rules, and verification without inventing organization-wide adoption or productivity figures.
 
 Public project actions should reach the demo or engineering guides. Use those
 guides for current integration scope and activation limits.

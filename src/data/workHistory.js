@@ -1,6 +1,6 @@
 export const professionalOutcomes = [
   { value: 'Technical leadership', label: 'Led large projects and engineering teams, aligning product and engineering around phased delivery plans.' },
-  { value: 'API standards and shared libraries', label: 'Standardized common handling and reusable code, giving teams a consistent basis for API design and review.' },
+  { value: 'API standards and shared libraries', label: 'Built API standards and reusable search libraries, giving teams a consistent basis for API design and review.' },
   { value: 'Domains moved out of a monolith', label: 'Kept old and new systems synchronized, checked parity, and retained a safe cutback path.' },
 ];
 
@@ -13,10 +13,11 @@ export const workHistory = [
     highlightCount: 5,
     description: [
       'Delivered platform releases on schedule by aligning product and engineering teams around phased plans and clear dependencies.',
-      'Created API-first standards, shared libraries, and testing patterns. Coached teams on clear contracts and consistent implementation.',
+      'Created API-first standards, shared libraries, and testing patterns. Used design reviews and coaching to help teams apply clear contracts and consistent handling.',
       'Extracted multiple domains from a monolith and migrated millions of records. Kept both systems synchronized, verified parity, and retained tested cutback paths through rollout.',
       'Replaced a search path that took more than 60 seconds with Elasticsearch, producing sub-second results.',
       'Introduced CI/CD, integration testing, and observability patterns that support same-day production fixes for customer-reported defects.',
+      'Experimented with AI-assisted development on a pilot team and presented findings to the engineering organization.',
       'Designed and load-tested a DDD/CQRS webhook platform that dispatched 10,000 calls in under 30 seconds while applying backpressure to protect downstream services.',
       'Delivered Azure AI Foundry provisioning and LLM gateway foundations while coordinating vendor and internal platform dependencies.',
     ],

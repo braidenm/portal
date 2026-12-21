@@ -63,12 +63,12 @@ def build_resume(output=OUTPUT):
         str(output), pagesize=letter, leftMargin=0.65 * inch, rightMargin=0.65 * inch,
         topMargin=0.5 * inch, bottomMargin=0.6 * inch,
         title="Braiden Miller - Senior Backend Software Engineer",
-        author="Braiden Miller", subject="Backend engineering, distributed systems and technical leadership",
+        author="Braiden Miller", subject="Technical leadership, backend systems and AI-assisted engineering",
         invariant=1,
     )
     story = [
         Paragraph("Braiden J. Miller", styles["name"]),
-        Paragraph("Senior Software Engineer | Backend &amp; Distributed Systems", styles["title"]),
+        Paragraph("Senior Software Engineer | Technical Leadership &amp; Backend Systems", styles["title"]),
         Paragraph(
             "Golden, Colorado | (219) 743-2686 | "
             '<link href="mailto:braidenjamesmiller@gmail.com" color="#155B75">braidenjamesmiller@gmail.com</link><br/>'
@@ -79,10 +79,10 @@ def build_resume(output=OUTPUT):
         ),
         section("Summary", styles),
         Paragraph(
-            "Senior software engineer building Java and Kotlin backend systems since 2019. Delivers API-first services, "
-            "event-driven workflows and secure integrations, with hands-on ownership from architecture through production. "
-            "Combines technical leadership with 7+ years of prior multi-unit retail management, balancing business needs, "
-            "delivery risk and technical debt.", styles["body"],
+            "Technical lead and hands-on engineer building Java and Kotlin systems since 2019. Leads large projects "
+            "with product and engineering teams, resolves difficult migration and performance problems, and gives teams "
+            "reusable search libraries and API standards. Builds shared AI-assisted delivery workflows in personal projects. "
+            "Brings 7+ years of prior multi-unit retail management and ownership from design through production.", styles["body"],
         ),
         section("Professional Experience", styles),
         *role("Senior Software Engineer II", "Pax8", "2022 - Present", [
@@ -97,10 +97,12 @@ def build_resume(output=OUTPUT):
             "Implemented Auth0 authentication and fine-grained authorization (FGA) for multi-tenant services.",
             "Secured sensitive data with tenant-level KMS encryption. Reduced redundant KMS calls by 90% "
             "through more efficient data use and just-in-time access.",
+            "Established API design and review standards, documented contracts and boundary-focused tests so teams "
+            "could build and review against consistent expectations.",
             "Built search capabilities using Lucene-syntax queries and semantic search.",
-            "Established API-first standards, documented public APIs, shared libraries and boundary-focused testing patterns.",
-            "Applied Axon-based DDD/CQRS and ports and adapters. Used modular monoliths where domain boundaries "
-            "were unclear, weighing service extraction against business needs and operational complexity.",
+            "Applied Axon-based DDD/CQRS and ports and adapters, choosing modular monoliths or service extraction "
+            "from domain boundaries and operational tradeoffs.",
+            "Experimented with AI-assisted development on a pilot team and presented findings to the engineering organization.",
             "Established repeatable CI/CD, integration testing and observability patterns that support same-day "
             "production fixes for customer-reported defects. Used traces, metrics, SLOs and alerting to diagnose issues.",
         ], styles),
@@ -125,17 +127,23 @@ def build_resume(output=OUTPUT):
         Paragraph("<b>Cloud and delivery:</b> AWS, Terraform, Docker, Kubernetes, GitHub Actions, CI/CD", styles["skill"]),
         Paragraph("<b>Quality and operations:</b> Distributed tracing, metrics, SLOs, alerting, Honeycomb, contract/integration/load testing", styles["skill"]),
         Paragraph("<b>Frontend:</b> React, TypeScript, Angular (AngularJS 1.x and Angular 2+)", styles["skill"]),
-        section("Personal Engineering Project", styles),
+        section("Personal Engineering & AI Delivery", styles),
         KeepTogether([
-            Paragraph("Platform App Lab / Media Transfer", styles["role"]),
+            Paragraph("Platform App Lab / Media Transfer &amp; Shared Agent Skills", styles["role"]),
             Paragraph(
-                "Build and operate a self-hosted Kotlin/Spring Boot modular platform with a React client, "
-                "Axon-backed domain lifecycles and selected provider ports/adapters. Publish release-matched "
-                "OpenAPI, ADRs and diagrams alongside automated tests, deployment and operational tooling.", styles["body"],
+                "Build and operate a self-hosted Kotlin/Spring Boot modular platform with a React client and "
+                "Axon-backed domain lifecycles. Publish release-matched APIs, architecture decisions, feature "
+                "examples and operational guidance.", styles["body"],
+            ),
+            Paragraph(
+                "Package reusable agent skills, repository rules and specification-led workflows so other engineers "
+                "can apply the same architecture, review and delivery practices across projects. Coordinate specialist "
+                "agents on bounded tasks; check results with integration tests, browser journeys and release evidence.", styles["body"],
             ),
             Paragraph(
                 '<link href="https://app.braidenmiller.com/about/developer/overview" color="#155B75">Architecture and APIs</link> | '
-                '<link href="https://app.braidenmiller.com/about/developer/walkthroughs/media-removal" color="#155B75">Feature walkthrough</link>', styles["skill"],
+                '<link href="https://app.braidenmiller.com/about/developer/walkthroughs/media-removal" color="#155B75">Feature walkthrough</link> | '
+                '<link href="https://app.braidenmiller.com/about/developer/delivery" color="#155B75">AI delivery workflow</link>', styles["skill"],
             ),
         ]),
         section("Education and Certifications", styles),

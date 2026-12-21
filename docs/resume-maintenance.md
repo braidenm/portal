@@ -1,9 +1,10 @@
-# Backend Resume Maintenance
+# Resume maintenance
 
 Updated 2026-10-20. The owner confirmed Auth0/FGA, tenant-level KMS, Lucene/semantic search and the supplied
 architecture/observability work belong to Pax8. Prior multi-unit retail management is seven-plus years, replacing
-the older six-year wording. No retail employer or dates are invented. AI/LLM content is excluded from the resume
-at the owner's request. This is not a change to the site's separate AI-assisted development description.
+the older six-year wording. No retail employer or dates are invented. On December 21, 2026, the owner requested
+AI-assisted engineering and team enablement in the resume, superseding the earlier AI exclusion. Keep the shared
+agent skills and delivery workflow under personal engineering; do not infer employer-wide adoption or model research.
 
 The resume is two US Letter pages with selectable, single-column text and clickable contact/evidence links.
 Existing employer titles, chronology, qualifications and numerical results are retained. Webhook timing describes
@@ -22,7 +23,7 @@ pdftoppm -png public/resume/Braiden_Miller.pdf tmp/resume
 ```
 
 Inspect both rendered pages for clipping, collisions, readable type and balanced spacing. The automated test checks
-two-page letter format, confirmed text, links, absence of AI content and byte-for-byte regeneration of the PDF.
+two-page letter format, confirmed career and AI-workflow text, links and byte-for-byte regeneration of the PDF.
 Pinned ReportLab and invariant metadata keep checked-in output reproducible. PR CI runs this test as well as the
 frontend content tests/build; it does not prove native PDF-viewer rendering on a phone.
 
@@ -33,9 +34,10 @@ Mirror the generator, `test_resume.py`, `resume-requirements.txt` and generated 
 and compare source/PDF SHA-256 values across both repos. Each remains independently buildable.
 
 Update the revision query on every public resume link together with its assertions. This revision is
-`v=20261127-1` in `ResumeViewer.jsx` and the app's `BraidenAboutPage.tsx`; the actual PDF path remains compatible.
+`v=20261221-1` in `ResumeViewer.jsx` and the app's `BraidenAboutPage.tsx`; the actual PDF path remains compatible.
 Use separate reviewed PRs, wait for their exact-head checks, and compare deployed PDF hashes after publication.
-The platform owns Spec 103 for this work. No new architecture ADR or domain/API change is introduced.
+Platform Demo retains the earlier fixed export in engineering record 103; its sibling `staff-ai-refresh.md`
+records this revision. Feature 021 owns public documentation/profile presentation. No new ADR or domain/API change is introduced.
 
 Owner wording refinement, 2026-10-20: multiple domains extracted; no Elasticsearch cutover duration; redundant KMS
 calls reduced by 90% through efficient data use and just-in-time access. This supersedes the prior KMS count-based

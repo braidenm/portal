@@ -28,9 +28,13 @@ class ResumeTest(unittest.TestCase):
             "patterns that support same-day production fixes",
             "tested path back to the original application",
             "Reduced redundant KMS calls by 90% through more efficient data use and just-in-time access",
+            "Technical lead", "API design and review standards", "reusable search libraries",
+            "Personal Engineering & AI Delivery", "reusable agent skills", "repository rules",
+            "specification-led workflows", "specialist agents", "bounded tasks",
+            "pilot team", "presented findings to the engineering organization",
         ]:
             self.assertIn(phrase.lower(), text.lower())
-        self.assertIsNone(re.search(r"\b(AI|LLM)\b|artificial intelligence|6 years of prior", text, re.I))
+        self.assertIsNone(re.search(r"6 years of prior|Staff Software Engineer II|trained frontier models", text, re.I))
         self.assertNotIn("two-week", text)
         self.assertNotIn("fewer than 100", text)
         links = []
@@ -44,6 +48,7 @@ class ResumeTest(unittest.TestCase):
         self.assertIn("mailto:braidenjamesmiller@gmail.com", links)
         self.assertIn("https://app.braidenmiller.com/about/developer/overview", links)
         self.assertIn("https://app.braidenmiller.com/about/developer/walkthroughs/media-removal", links)
+        self.assertIn("https://app.braidenmiller.com/about/developer/delivery", links)
         self.assertNotIn("https://github.com/braidenm/platform-demo", links)
 
 

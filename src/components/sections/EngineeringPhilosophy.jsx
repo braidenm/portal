@@ -6,7 +6,7 @@ const principles = [
   { title: 'Understand the domain', description: 'Agree on business rules with product partners and the teams that own the data.' },
   { title: 'Choose practical boundaries', description: 'Start with cohesive modules. Split services when ownership, scaling, or deployment needs justify the extra work.' },
   { title: 'Plan for failure', description: 'Define timeouts, safe retries, recovery, and a phased release before implementation.' },
-  { title: 'Keep feedback close', description: 'Use tests and production signals to check behavior, then adjust with the people using the software.' },
+  { title: 'Make the next change easier', description: 'Turn recurring problems into shared libraries, design standards, and examples that other engineers can use and improve.' },
 ];
 
 const standards = [
@@ -19,10 +19,10 @@ const standards = [
 ];
 
 const aiWorkflow = [
-  { title: 'Agree on requirements', description: 'People define the goal, rules, and acceptance examples.' },
-  { title: 'Keep context in the repo', description: 'Specs, decisions, API contracts, and diagrams guide the work.' },
-  { title: 'Build a small slice', description: 'AI implements within the agreed architecture; changes stay reviewable.' },
-  { title: 'Verify with people', description: 'Run risk-based tests, review the result, and check it with stakeholders.' },
+  { title: 'Define the outcome together', description: 'Product partners and engineers agree on behavior, tradeoffs, and acceptance examples before implementation.' },
+  { title: 'Share the working method', description: 'Versioned skills describe repeatable tasks. Repository rules, specs, and API contracts give people and agents the same starting point.' },
+  { title: 'Give agents bounded work', description: 'Split implementation and review into small tasks with clear ownership, permitted tools, and a defined result.' },
+  { title: 'Check results and improve the workflow', description: 'Review changes, run tests and CI, and verify deployment. Turn recurring review findings into better examples, skills, or automated checks.' },
 ];
 
 const EngineeringPhilosophy = () => (
@@ -64,7 +64,8 @@ const EngineeringPhilosophy = () => (
       <Box sx={{ mt: { xs: 5, md: 6 } }}>
         <Typography variant="h4" component="h3" sx={{ fontWeight: 700 }}>How I work with AI</Typography>
         <Typography color="text.secondary" sx={{ mt: 1.5, maxWidth: 850 }}>
-          AI helps with implementation, documentation, and testing. People retain product, architecture,
+          In my personal projects, I build reusable workflows for AI-assisted delivery: shared skills,
+          repository rules, and checks that help another engineer pick up the work. People retain product, architecture,
           security, and release decisions.
         </Typography>
         <Stack component="ol" spacing={2} sx={{ mt: 3, pl: 3 }}>
@@ -75,6 +76,9 @@ const EngineeringPhilosophy = () => (
             </Box>
           ))}
         </Stack>
+        <Link href="https://app.braidenmiller.com/about/developer/delivery" target="_blank" rel="noopener noreferrer" sx={{ display: 'inline-block', mt: 2, py: 1 }}>
+          See the shared workflow and its verification steps
+        </Link>
       </Box>
     </Container>
   </SectionContainer>
