@@ -19,6 +19,7 @@ export const projects = [
     deliveryEvidenceTitle: 'Delivery and tradeoffs',
     deliveryEvidence: [
       'Specs and design decisions connect requirements to code, API contracts, and tests.',
+      'Reusable agent skills and repository rules keep AI-assisted work consistent and reviewable.',
       'CI/CD ties immutable images to a reviewed commit, deployment checks, and recovery.',
       'Ports/adapters adoption is partial; cross-module boundary debt is documented. The Developer guide records each integration’s scope and activation limits.',
     ],
@@ -28,6 +29,7 @@ export const projects = [
       { label: 'API contracts', href: `${developerDocs}/api-contracts` },
       { label: 'Ports and adapters', href: `${developerDocs}/ports-adapters` },
       { label: 'Observability', href: `${developerDocs}/observability` },
+      { label: 'AI-assisted delivery', href: `${developerDocs}/delivery` },
     ],
     technologies: ['Kotlin', 'Spring Boot', 'Axon', 'PostgreSQL', 'React', 'TypeScript', 'Docker', 'GitHub Actions'],
   },

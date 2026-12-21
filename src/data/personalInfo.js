@@ -8,7 +8,7 @@ export const personalInfo = {
   github: 'https://github.com/braidenm',
   linkedin: 'https://www.linkedin.com/in/braiden-miller-64173015/',
   aboutMe: 'I am a Colorado-based software engineer with a background in business management.',
-  heroDescription: 'As a technical lead, I guide large backend projects with product and engineering teams. I set API standards and build reusable search libraries to make implementation and design reviews more consistent.',
+  heroDescription: 'I lead complex backend projects with product and engineering teams. I turn shared problems into clear designs, reusable libraries, and API standards that help engineers build and review consistent software.',
 };
 
 export const education = {
